@@ -64,6 +64,7 @@
 ### Node.js
 
 - [flamebearer](https://github.com/mapbox/flamebearer) - Flame graph tool for Node and V8.
+- [apiprofiler](https://github.com/jul6art/apiprofiler) - Per-request profiler for Node.js (Express, Fastify, NestJS, Hono) that records each request's SQL queries, outgoing HTTP calls and timeline through OpenTelemetry instrumentations, without wrapping database clients; flags N+1 queries and keeps profiles on the developer's machine.
 
 ## 4. Database
 

@@ -3,14 +3,16 @@
 ## Contents
 
 - [1. System Overview](#1-system-overview)
-- [2. Runntime Platfom](#2-runntime-platfom)
-- [3. Application](#3-application)
-- [4. Database](#4-database)
-- [5. Security](#5-security)
-- [6. Examples and Sandbox's](#6-examples-and-sandboxs)
-- [7. References](#7-references)
-- [8. License](#8-license)
-- [9. Contributing](#9-contributing)
+- [2. Standards & Specifications](#2-standards--specifications)
+- [3. Runntime Platfom](#3-runntime-platfom)
+- [4. Application](#4-application)
+- [5. Database](#5-database)
+- [6. Security](#6-security)
+- [7. Examples and Sandbox's](#7-examples-and-sandboxs)
+- [8. Documentation](#8-documentation)
+- [9. References](#9-references)
+- [10. License](#10-license)
+- [11. Contributing](#11-contributing)
 
 ## 1. System Overview
 
@@ -28,11 +30,15 @@
 - [Cpuusage](https://github.com/d99kris/cpuusage) - Instrumentation CPU profiler for Linux and macOS applications.
 - [Diago](https://github.com/remeh/diago) - Visualization tool for profiles and heap snapshots generated with `pprof`.
 
-## 2. Runntime Platfom
+## 2. Standards & Specifications
+
+Specifications, formats and conventions for portable profiling data and interchange.
+
+## 3. Runntime Platfom
 
 - [conprof](https://github.com/conprof/conprof) - Collects, stores and makes profiles available to be queried over time.
 
-## 3. Application
+## 4. Application
 
 - [Pyroscope](https://github.com/pyroscope-io/pyroscope) - Open source continuous profiling platform.
 - [PolarSignals](https://www.polarsignals.com/) - Polar Signals Continuous Profiler collects, stores and makes profiles available to be queried over time.
@@ -66,24 +72,36 @@
 - [flamebearer](https://github.com/mapbox/flamebearer) - Flame graph tool for Node and V8.
 - [apiprofiler](https://github.com/jul6art/apiprofiler) - Per-request profiler for Node.js (Express, Fastify, NestJS, Hono) that records each request's SQL queries, outgoing HTTP calls and timeline through OpenTelemetry instrumentations, without wrapping database clients; flags N+1 queries and keeps profiles on the developer's machine.
 
-## 4. Database
+## 5. Database
 
 - [soda-sql](https://github.com/sodadata/soda-sql) - Data testing, monitoring, and profiling for SQL-accessible data.
 - [Insecticide](https://github.com/city-mobil/insecticide) - Tool suite for Redis configuration profiling.
 
-## 5. Security
+## 6. Security
 
-## 6. Examples and Sandbox's
+## 7. Examples and Sandbox's
 
 - https://github.com/thegreystone/jmc-tutorial
 
-## 7. References
+## 8. Documentation
 
-## 8. License
+Books, papers, articles and talks for learning about profiling and performance analysis.
+
+### Books
+
+### Papers
+
+### Articles
+
+### Talks & Videos
+
+## 9. References
+
+## 10. License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0)
 
-## 9. Contributing
+## 11. Contributing
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
 

@@ -196,6 +196,7 @@ Books, papers, articles and talks for learning about profiling and performance a
 ### Articles
 
 - [The Flame Graph](https://queue.acm.org/detail.cfm?id=2927301) - ACM Queue article by Brendan Gregg on visualizing profiler output as flame graphs.
+- [Why 120 Hz Scrolling Still Stuttered (and Text Blurred) When Building a Mac-to-Mac Remote Desktop](https://dev.to/pin_pong/why-120-hz-scrolling-still-stuttered-and-text-blurred-when-building-a-mac-to-mac-remote-desktop-ig6) - Profiling macOS AppKit scroll-event timestamps against handler arrival latency (with MIT Swift package [ScrollCadence](https://github.com/coderpan/ScrollCadence)).
 
 ### Talks & Videos
 
